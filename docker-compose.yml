@@ -1,0 +1,28 @@
+volumes:
+  deemix_config:
+  deemix_downloads:
+
+services:
+  deemix:
+    container_name: apertune-deemix
+    image: ghcr.io/bambanah/deemix:latest
+    ports:
+      - "6595:6595"
+    volumes:
+      - deemix_config:/config
+      - deemix_downloads:/downloads
+    restart: unless-stopped
+
+  apertune:
+    container_name: apertune
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env.apertune
+    ports:
+      - "10002:10002"
+      - "11002:11002"
+    depends_on:
+      - deemix
+    restart: unless-stopped
