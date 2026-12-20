@@ -20,6 +20,8 @@ services:
       dockerfile: Dockerfile
     env_file:
       - .env.apertune
+    volumes:
+      - ./apertune.json:/app/apertune.json
     ports:
       - "10002:10002"
       - "11002:11002"
