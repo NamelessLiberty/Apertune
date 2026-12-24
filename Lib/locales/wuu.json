@@ -1,0 +1,9 @@
+{
+  "apertune": {
+    "settings": {
+      "title": "Apertune 设置",
+      "description": "配置 Apertune 个偏好设置。",
+      "empty": "还呒没配置 Apertune 专属设置。"
+    }
+  }
+}

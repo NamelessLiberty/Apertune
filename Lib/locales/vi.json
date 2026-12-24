@@ -1,0 +1,9 @@
+{
+  "apertune": {
+    "settings": {
+      "title": "Cài đặt Apertune",
+      "description": "Cấu hình tùy chọn cho Apertune.",
+      "empty": "Chưa cấu hình cài đặt riêng cho Apertune."
+    }
+  }
+}

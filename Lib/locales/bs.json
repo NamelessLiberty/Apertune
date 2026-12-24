@@ -1,0 +1,9 @@
+{
+  "apertune": {
+    "settings": {
+      "title": "Postavke za Apertune",
+      "description": "Konfigurišite postavke za Apertune.",
+      "empty": "Još nisu konfigurisane specifične postavke za Apertune."
+    }
+  }
+}

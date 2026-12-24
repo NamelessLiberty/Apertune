@@ -1,0 +1,9 @@
+{
+  "apertune": {
+    "settings": {
+      "title": "Apertune Ayarları",
+      "description": "Apertune için tercihleri yapılandırın.",
+      "empty": "Henüz Apertune uygulamasına özgü ayar yapılandırılmadı."
+    }
+  }
+}

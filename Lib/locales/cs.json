@@ -1,0 +1,9 @@
+{
+  "apertune": {
+    "settings": {
+      "title": "Nastavení Apertune",
+      "description": "Upravte předvolby pro Apertune.",
+      "empty": "Pro Apertune zatím nejsou nastaveny žádné specifické volby."
+    }
+  }
+}

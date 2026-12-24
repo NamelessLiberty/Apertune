@@ -3,16 +3,18 @@
 import * as React from "react"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, IconBell, IconSettings } from "@NamelessLiberty/hephaestus"
 import { AppNotificationsSettings, type AppSettingsTab } from "@NamelessLiberty/eleuthia-lib/react"
+import { useApertuneI18n } from "./i18n"
 
 function ApertuneGeneralSettings() {
+  const { t } = useApertuneI18n()
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Apertune Settings</CardTitle>
-        <CardDescription>Configure preferences for Apertune.</CardDescription>
+        <CardTitle>{t("settings.title")}</CardTitle>
+        <CardDescription>{t("settings.description")}</CardDescription>
       </CardHeader>
-      <CardContent className="text-sm text-muted-foreground">
-        No Apertune-specific settings configured yet.
+      <CardContent>
+        <p className="text-muted-foreground">{t("settings.empty")}</p>
       </CardContent>
     </Card>
   )

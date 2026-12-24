@@ -1,0 +1,9 @@
+{
+  "apertune": {
+    "settings": {
+      "title": "Tetapan Apertune",
+      "description": "Konfigurasikan keutamaan untuk Apertune.",
+      "empty": "Tiada tetapan khusus Apertune dikonfigurasikan lagi."
+    }
+  }
+}

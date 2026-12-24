@@ -1,0 +1,9 @@
+{
+  "apertune": {
+    "settings": {
+      "title": "Ρυθμίσεις Apertune",
+      "description": "Διαμορφώστε τις προτιμήσεις για το Apertune.",
+      "empty": "Δεν έχουν διαμορφωθεί ακόμα ρυθμίσεις για το Apertune."
+    }
+  }
+}

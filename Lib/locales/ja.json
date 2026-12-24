@@ -1,0 +1,9 @@
+{
+  "apertune": {
+    "settings": {
+      "title": "Apertune の設定",
+      "description": "Apertune の環境設定を構成します。",
+      "empty": "Apertune 固有の設定はまだ構成されていません。"
+    }
+  }
+}

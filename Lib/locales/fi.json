@@ -1,0 +1,9 @@
+{
+  "apertune": {
+    "settings": {
+      "title": "Sovelluksen Apertune asetukset",
+      "description": "Määritä sovelluksen Apertune asetukset.",
+      "empty": "Sovellukselle Apertune ei ole vielä määritetty omia asetuksia."
+    }
+  }
+}

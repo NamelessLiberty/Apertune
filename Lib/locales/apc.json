@@ -1,0 +1,9 @@
+{
+  "apertune": {
+    "settings": {
+      "title": "إعدادات Apertune",
+      "description": "اضبط تفضيلات Apertune.",
+      "empty": "ما في إعدادات خاصة بـ Apertune مضبوطة لهلأ."
+    }
+  }
+}

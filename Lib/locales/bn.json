@@ -1,0 +1,9 @@
+{
+  "apertune": {
+    "settings": {
+      "title": "Apertune সেটিংস",
+      "description": "Apertune-এর পছন্দসমূহ কনফিগার করুন।",
+      "empty": "এখনও Apertune-নির্দিষ্ট কোনো সেটিংস কনফিগার করা হয়নি।"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "apertune": {
+    "settings": {
+      "title": "Setelan Apertune",
+      "description": "Atur preferensi kanggo Apertune.",
+      "empty": "Durung ana setelan khusus Apertune sing diatur."
+    }
+  }
+}

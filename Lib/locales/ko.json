@@ -1,0 +1,9 @@
+{
+  "apertune": {
+    "settings": {
+      "title": "Apertune 설정",
+      "description": "Apertune의 환경설정을 구성합니다.",
+      "empty": "아직 구성된 Apertune 전용 설정이 없습니다."
+    }
+  }
+}
