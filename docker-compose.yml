@@ -7,7 +7,8 @@ services:
     container_name: apertune-deemix
     image: ghcr.io/bambanah/deemix:latest
     ports:
-      - "6595:6595"
+      # Bound to loopback; use a reverse proxy on the host or shared network for external access.
+      - "127.0.0.1:6595:6595"
     volumes:
       - deemix_config:/config
       - deemix_downloads:/downloads
@@ -21,10 +22,11 @@ services:
     env_file:
       - .env.apertune
     volumes:
-      - ./apertune.json:/app/apertune.json
+      - ./apertune.json:/app/apertune.json:ro
     ports:
-      - "10002:10002"
-      - "11002:11002"
+      # Bound to loopback; use a reverse proxy on the host or shared network for external access.
+      - "127.0.0.1:10002:10002"
+      - "127.0.0.1:11002:11002"
     depends_on:
       - deemix
     restart: unless-stopped
