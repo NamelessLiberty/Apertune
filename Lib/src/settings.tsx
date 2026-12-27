@@ -3,6 +3,7 @@
 import * as React from "react"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, IconBell, IconSettings } from "@NamelessLiberty/hephaestus"
 import { AppNotificationsSettings, type AppSettingsTab } from "@NamelessLiberty/eleuthia-lib/react"
+import { appMeta } from "./config"
 import { useApertuneI18n } from "./i18n"
 
 function ApertuneGeneralSettings() {
@@ -21,7 +22,7 @@ function ApertuneGeneralSettings() {
 }
 
 function ApertuneNotificationsSettings() {
-  return <AppNotificationsSettings appId="apertune" appName="Apertune" />
+  return <AppNotificationsSettings appId={appMeta.id} appName={appMeta.name} />
 }
 
 export const settingsTabs: AppSettingsTab[] = [

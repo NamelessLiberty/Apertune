@@ -20,7 +20,7 @@ services:
       context: .
       dockerfile: Dockerfile
     env_file:
-      - .env.apertune
+      - Elysia/.env
     volumes:
       - ./apertune.json:/app/apertune.json:ro
     ports:
