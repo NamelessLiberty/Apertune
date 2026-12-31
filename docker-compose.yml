@@ -12,13 +12,24 @@ services:
     volumes:
       - deemix_config:/config
       - deemix_downloads:/downloads
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:6595/ >/dev/null 2>&1 || nc -z 127.0.0.1 6595"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
     restart: unless-stopped
+    networks:
+      - namelessliberty
 
   apertune:
     container_name: apertune
     build:
       context: .
       dockerfile: Dockerfile
+      additional_contexts:
+        shared: ../packages/shared
+        eleuthia-lib: ../Eleuthia/Lib
+        hephaestus: ../Hephaestus
     env_file:
       - Elysia/.env
     volumes:
@@ -29,4 +40,17 @@ services:
       - "127.0.0.1:11002:11002"
     depends_on:
       - deemix
+    healthcheck:
+      test: ["CMD", "bun", "-e", "const r = await fetch('http://127.0.0.1:11002/ready'); if (!r.ok) process.exit(1);"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
     restart: unless-stopped
+    networks:
+      - namelessliberty
+
+networks:
+  namelessliberty:
+    name: namelessliberty
+    driver: bridge
