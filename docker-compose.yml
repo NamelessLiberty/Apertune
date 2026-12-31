@@ -4,7 +4,7 @@ volumes:
 
 services:
   deemix:
-    container_name: apertune-deemix
+    container_name: ${COMPOSE_CONTAINER_PREFIX:-}apertune-deemix
     image: ghcr.io/bambanah/deemix:latest
     ports:
       # Bound to loopback; use a reverse proxy on the host or shared network for external access.
@@ -22,7 +22,7 @@ services:
       - namelessliberty
 
   apertune:
-    container_name: apertune
+    container_name: ${COMPOSE_CONTAINER_PREFIX:-}apertune
     build:
       context: .
       dockerfile: Dockerfile
